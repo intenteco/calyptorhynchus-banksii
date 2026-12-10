@@ -1,0 +1,11 @@
+{
+  "schema": "synth.project/v2",
+  "name": "calyptorhynchus-banksii",
+  "domain": "biosphere",
+  "work_packet": "TW-19",
+  "entity_iri": "https://ecopunk.org/entity/taxa/calyptorhynchus-banksii",
+  "entry_source": "source/calyptorhynchus-banksii.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}

@@ -1,0 +1,30 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix twin: <https://ecopunk.org/ontology/twin#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/calyptorhynchus-banksii> a eco:PsittacineSpecimen ;
+    dct:title "Calyptorhynchus banksii (Red-tailed Black-Cockatoo)" ;
+    dwc:scientificName "Calyptorhynchus banksii" ;
+    dwc:vernacularName "Red-tailed black-cockatoo" ;
+    dwc:order "Psittaciformes" ;
+    dwc:family "Cacatuidae" ;
+    eco:bodyPlan "psittacine" ;
+    eco:bodyLengthM "0.6"^^xsd:decimal ;
+    eco:wingspanM "1.1"^^xsd:decimal ;
+    eco:adultMassKg "0.75"^^xsd:decimal ;
+    eco:groundContact "zygodactyl_toe_y_0" ;
+    eco:nonViolent true ;
+    eco:crestStyle "helmet" ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/calyptorhynchus-banksii#socket_perch> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/calyptorhynchus-banksii#socket_beak> ;
+    twin:hasFamilyManifest <https://ecopunk.org/entity/taxa/calyptorhynchus-banksii#twin-family> .
+
+<https://ecopunk.org/entity/taxa/calyptorhynchus-banksii#twin-family> a twin:TwinFamilyManifest ;
+    twin:primaryPhenotype "male" ;
+    twin:dimorphic true ;
+    twin:sexMorph <https://ecopunk.org/entity/taxa/calyptorhynchus-banksii#sex-male> , <https://ecopunk.org/entity/taxa/calyptorhynchus-banksii#sex-female> .
+
+<https://ecopunk.org/entity/taxa/calyptorhynchus-banksii#sex-male> a twin:SexMorph ; twin:sex "male" ; twin:note "Glossy black with solid red tail panels and a heavy grey bill." .
+<https://ecopunk.org/entity/taxa/calyptorhynchus-banksii#sex-female> a twin:SexMorph ; twin:sex "female" ; twin:note "Black with yellow spots on the head and wings and an orange-yellow barred tail." .
